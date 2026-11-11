@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183d3b">
+  <meta name="description" content="CPV Walker Fayette County interactive presentation concept. Explore a site map and try illustrative before-and-after comparisons.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>CPV Walker Fayette County | Interactive presentation concept</title>
+  <link rel="icon" href="assets/haley-aldrich.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="map-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#overview" aria-label="Haley & Aldrich, CPV Walker Fayette County overview"><img src="assets/haley-aldrich.svg" alt="Haley & Aldrich" width="181" height="50"></a>
+    <div class="header-project"><strong>CPV Walker Fayette County</strong><span>Fayette County, Ohio</span></div>
+    <nav aria-label="Main navigation"><a href="#overview" data-nav="overview">Overview</a><a href="#site-map" data-nav="map">Site map</a><a href="#view-01" data-nav="view">Sample views</a></nav>
+    <span class="concept-badge">Concept preview</span>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section id="overview-page" class="screen overview-screen" aria-labelledby="hero-title">
+      <div class="overview-copy">
+        <p class="eyebrow">PROJECT OVERVIEW</p><h1 id="hero-title" tabindex="-1">CPV Walker<br>Fayette County</h1>
+        <p class="overview-description">Site location, surroundings, and selected view comparisons for public-meeting review.</p>
+        <dl class="site-facts"><div><dt>Location</dt><dd>Fayette County, Ohio</dd></div><div><dt>Site setting</dt><dd>Agricultural land, local roads, and wooded drainage corridors</dd></div><div><dt>Viewpoint status</dt><dd>Sample locations · final selection pending</dd></div></dl>
+        <a class="button primary" href="#site-map">Open site map <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="#view-01">Open sample comparison <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="overview-visual"><img src="assets/site-overview-v2.png" alt="Conceptual three-quarter aerial of the wider site setting with agricultural fields, local roads and wooded drainage corridors" width="1672" height="941" fetchpriority="high"><figcaption><strong>Site and surrounding context</strong><span>Conceptual visualization based on site references · Use the site map for geographic reference.</span></figcaption></figure>
+    </section>
+    <section class="screen explore-section" hidden id="site-map" aria-labelledby="map-title">
+        <div class="map-layout">
+          <div class="section-heading"><div><p class="eyebrow">01 / SITE LOCATION</p><h2 id="map-title" tabindex="-1">Site map & viewpoints</h2></div><p>Select a numbered marker to open a sample comparison.<br>Zoom in or drag the map to inspect the surroundings.</p></div>
+          <div class="explorer-grid">
+            <div class="map-column">
+              <div class="map-frame">
+                <svg id="site-map-svg" viewBox="0 0 1024 900" role="img" aria-label="Interactive site aerial with two example viewpoint markers" tabindex="0">
+                  <defs><clipPath id="aerial-clip"><rect width="1024" height="900"/></clipPath><filter id="pin-shadow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity=".3"/></filter></defs>
+                  <image href="assets/context-aerial.jpg" x="-2621.6382759635894" y="-3873.406214102192" width="6101.305772365302" height="9695.909525239631" preserveAspectRatio="none"/>
+                  <image href="assets/site-aerial.jpg" width="1024" height="900"/>
+                  <g id="route-lines" clip-path="url(#aerial-clip)" hidden></g>
+                  <g id="map-markers">
+                    <a href="#view-01" class="map-marker" data-marker="01" aria-label="Open sample viewpoint 01, Open field"><circle class="pin-halo" cx="310" cy="224" r="40"/><circle class="pin-circle" cx="310" cy="224" r="28" filter="url(#pin-shadow)"/><text x="310" y="232" text-anchor="middle">01</text></a>
+                    <a href="#view-02" class="map-marker" data-marker="02" aria-label="Open sample viewpoint 02, Landscape edge"><circle class="pin-halo" cx="893" cy="322" r="40"/><circle class="pin-circle" cx="893" cy="322" r="28" filter="url(#pin-shadow)"/><text x="893" y="330" text-anchor="middle">02</text></a>
+                  </g>
+                </svg>
+                <div class="map-topline"><span class="map-label">FAYETTE COUNTY, OHIO</span><span class="north-arrow" title="North is up">N <span aria-hidden="true">↑</span></span></div>
+                <div class="map-tools" aria-label="Map controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset-map" aria-label="Reset map view" title="Reset map view">⌂</button></div>
+                <div class="map-caption"><span id="zoom-label">100%</span><span>USDA NAIP / USGS reference imagery</span></div>
+              </div>
+              <div class="map-options"><label><input id="show-routes" type="checkbox"> Show recorded travel route</label><span id="route-legend" hidden><i class="route-color violet"></i>GPS 005</span><button class="text-button" data-about>Map notes <span aria-hidden="true">↗</span></button></div>
+              <p class="map-disclosure">Example markers show how navigation will work. They are not selected camera positions, and the sample images are not views from these coordinates.</p>
+            </div>
+            <aside class="view-list" aria-label="Sample viewpoints">
+              <div class="view-list-heading"><span class="eyebrow">CHOOSE A SAMPLE VIEW</span><span>2 examples</span></div>
+              <article class="view-card" data-card="01">
+                <a href="#view-01" class="view-card-image" aria-label="Compare sample 01, Open field"><img src="assets/open-before.png" alt="Illustrative open-field landscape" width="1672" height="941" loading="lazy"><span>01</span><span class="image-arrow" aria-hidden="true">↗</span></a>
+                <div class="view-card-copy"><span class="small-label">ILLUSTRATIVE COMPARISON</span><h3><a href="#view-01">Open field</a></h3><p>Open foreground with a distant tree line.</p><div class="card-actions"><a href="#view-01">Compare this view <span aria-hidden="true">→</span></a><button class="locate-button" data-locate="01" aria-label="Locate sample 01 on the map">Locate</button></div></div>
+              </article>
+              <article class="view-card" data-card="02">
+                <a href="#view-02" class="view-card-image" aria-label="Compare sample 02, Landscape edge"><img src="assets/screened-before.png" alt="Illustrative field seen through an opening in trees" width="1672" height="941" loading="lazy"><span>02</span><span class="image-arrow" aria-hidden="true">↗</span></a>
+                <div class="view-card-copy"><span class="small-label">ILLUSTRATIVE COMPARISON</span><h3><a href="#view-02">Landscape edge</a></h3><p>Foreground vegetation with a partial opening.</p><div class="card-actions"><a href="#view-02">Compare this view <span aria-hidden="true">→</span></a><button class="locate-button" data-locate="02" aria-label="Locate sample 02 on the map">Locate</button></div></div>
+              </article>
+            </aside>
+          </div>
+        </div>
+      </section>
+    <section id="view-page" class="screen view-page" hidden aria-labelledby="view-title">
+      <div class="view-heading"><div class="view-identification"><a class="back-link" href="#site-map">← Site map</a><div><p class="eyebrow" id="view-eyebrow">SAMPLE VIEW 01</p><h1 id="view-title" tabindex="-1">Open field</h1><p id="view-description">Open foreground with a distant tree line.</p></div></div><div class="view-actions"><div class="view-pagination"><button id="previous-view" aria-label="Previous sample view">←</button><span id="view-position">01 / 02</span><button id="next-view" aria-label="Next sample view">→</button></div><button class="button secondary" id="view-details">View information</button></div></div>
+      <div class="comparison-shell" id="comparison-shell">
+        <div class="presentation-topbar"><span><strong id="presentation-title">01 · Open field</strong><small>CPV WALKER FAYETTE COUNTY · CONCEPT PREVIEW</small></span><button class="button light" id="exit-presentation">Exit fullscreen <span aria-hidden="true">×</span></button></div>
+        <div class="image-area" id="image-area"><div class="compare-stage" id="compare-stage" style="--split:50%">
+          <img id="before-image" src="assets/open-before.png" alt="Conceptual before landscape" width="1672" height="941" draggable="false">
+          <img id="after-image" class="after-image" src="assets/open-after.png" alt="Conceptual after landscape with an illustrative facility" width="1672" height="941" draggable="false">
+          <span class="stage-label before-label">BEFORE <small>Conceptual visualization</small></span><span class="stage-label after-label">AFTER <small>Conceptual visualization</small></span>
+          <div class="compare-divider" aria-hidden="true"><span>‹<i></i>›</span></div>
+          <span class="stage-footnote">Conceptual visualization · Not the project design</span>
+        </div></div>
+        <div class="comparison-controls" id="comparison-controls"><div class="comparison-control-heading"><label for="compare-range">Drag the divider to compare</label><div class="comparison-presets" role="group" aria-label="Comparison display"><button data-position="100" aria-pressed="false">Before</button><button data-position="50" aria-pressed="true">Split</button><button data-position="0" aria-pressed="false">After</button></div><div class="fullscreen-actions" role="group" aria-label="Fullscreen views"><span>Fullscreen</span><button data-fullscreen="before" aria-label="Fullscreen before">Before ⛶</button><button data-fullscreen="after" aria-label="Fullscreen after">After ⛶</button><button data-fullscreen="split" id="present-button" aria-label="Fullscreen comparison">Comparison ⛶</button></div></div>
+          <input id="compare-range" type="range" min="0" max="100" value="50" aria-label="Comparison divider position" aria-valuetext="50 percent before, 50 percent illustrative after">
+          <div class="range-captions"><span>Before · conceptual</span><span class="keyboard-hint">← → adjust divider</span><span>After · conceptual</span></div>
+        </div>
+        <div class="presentation-bottom"><button id="present-previous">← Previous view</button><span id="fullscreen-status">Esc to exit</span><button id="present-next">Next view →</button></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span class="footer-project">CPV Walker Fayette County <span>· Concept preview</span></span><div class="footer-credit"><span>Prepared by <strong>PLANIT Studio</strong></span><img src="assets/planit-lockup.png" alt="PLANIT logo" width="86" height="31"></div><button class="text-button" data-about>Sources & preview notes</button></footer>
+  <dialog id="view-dialog" aria-labelledby="view-dialog-title"><div class="dialog-heading"><h2 id="view-dialog-title">View information</h2><button class="icon-button" id="close-view-details" aria-label="Close view information">×</button></div>      <div class="view-notes"><div><span class="small-label">VISUAL REVIEW</span><p id="view-purpose">Compare visible structures against the existing horizon and vegetation. This sample does not establish actual project visibility.</p></div><div><span class="small-label">VIEWPOINT RECORD</span><dl class="view-record"><div><dt>Location / direction</dt><dd>Pending team selection</dd></div><div><dt>Camera / field of view</dt><dd>Pending verification</dd></div><div><dt>Public viewing context</dt><dd>To be confirmed for each location</dd></div><div><dt>Current image status</dt><dd>Conceptual visualization only</dd></div></dl></div></div>
+      <p class="imagery-note">Both images are conceptual visualizations. Facility form, scale, placement, and landscape conditions are fictional. Final comparisons will use approved site photography, the client model, and verified camera matches. No conclusion about actual public effects is presented in this preview.</p>
+</dialog>
+    <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-heading"><span class="eyebrow">ABOUT THIS PREVIEW</span><button class="icon-button" id="close-about" aria-label="Close preview notes">×</button></div><h2 id="about-title">Sources & presentation status</h2><p>This concept demonstrates direct access to site information and visual comparisons for Haley & Aldrich’s public-meeting presenter.</p><dl><dt>Authentic project context</dt><dd>The map uses the existing project’s USDA NAIP aerial reference, delivered through USGS. The close site imagery is dated May 26, 2023 in the project setup records. The wider context uses the same imagery service; its full acquisition-date coverage is not established. The optional GPS 005 line comes from the recorded travel route visible within this close aerial extent. Other routes, including 004, lie outside this map view. No route gaps have been joined. A confirmed project boundary has not been added.</dd><dt>Illustrative examples</dt><dd>The two marker positions are examples, not approved camera locations. Both image pairs are conceptual visualizations and are not photographs from the map markers. The opening oblique image is a conceptual reconstruction of the wider site setting, not a survey or verified 3D model. The comparison facility is fictional and does not represent the CPV Walker Fayette County design or a visual-impact assessment.</dd><dt>Required project inputs</dt><dd>Confirm the selected viewpoints, camera direction and field of view, client-model revision and placement, and imagery sources. Replace the demonstration pairs with reviewed, camera-matched composites. The interface can accommodate the final number of selected views. Statements about effects on the public require supporting project information and review.</dd><dt>Meeting use</dt><dd>This package works locally with its included assets. The same presentation can be reviewed online or used offline. Dedicated overview, map, and comparison screens fit a desktop meeting display. Fullscreen Before, After, and Comparison controls are available, with an expanded viewing mode if browser fullscreen is unavailable. Final display and offline checks should use Lynn’s meeting laptop.</dd></dl><p class="dialog-footnote">Prepared as a Haley & Aldrich concept preview, with presentation development by PLANIT Studio. Concept preview; not an approved project presentation.</p><button class="button primary" id="about-done">Back to the preview</button></dialog>
+
+  <div id="live-status" class="sr-only" aria-live="polite"></div>
+  <noscript><div class="noscript-note">This presentation needs JavaScript enabled.</div></noscript>
+</body>
+</html>
